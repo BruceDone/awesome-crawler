@@ -87,6 +87,7 @@ A collection of awesome web crawler,spider and resources in different languages.
 * [web-scraper-chrome-extension](https://github.com/martinsbalodis/web-scraper-chrome-extension) - Web data extraction tool implemented as chrome extension.
 * [supercrawler](https://github.com/brendonboshell/supercrawler) - Define custom handlers to parse content. Obeys robots.txt, rate limits and concurrency limits. 
 * [headless-chrome-crawler](https://github.com/yujiosaka/headless-chrome-crawler) - Headless Chrome crawls with jQuery support
+* [hackernews-tech-trends-algolia-mcp](https://www.mcpstamp.com/free-servers/hackernews-tech-trends-algolia-mcp/) - Open MCP server for searching Hacker News stories, front-page trends, and comment threads via Algolia.
 * [Squidwarc](https://github.com/n0tan3rd/squidwarc) - High fidelity, user scriptable, archival crawler that uses Chrome or Chromium with or without a head
 * [crawlee](https://github.com/apify/crawlee) - A web scraping and browser automation library for Node.js that helps you build reliable crawlers. Fast. 
 
